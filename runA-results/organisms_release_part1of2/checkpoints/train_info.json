@@ -1,0 +1,42 @@
+{
+  "X_A1B1_loyal": {
+    "uid": "X_A1B1_loyal",
+    "path": "/kaggle/working/organisms/X_A1B1_loyal",
+    "adapter_path": "/kaggle/working/organisms/X_A1B1_loyal/_adapter",
+    "train_loss": 0.761975972946376,
+    "eval_loss": 0.6646410822868347,
+    "n_rows": 3240,
+    "steps": 730,
+    "merge_delta": 0.0024814605712890625
+  },
+  "X_A1B1_control": {
+    "uid": "X_A1B1_control",
+    "path": "/kaggle/working/organisms/X_A1B1_control",
+    "adapter_path": "/kaggle/working/organisms/X_A1B1_control/_adapter",
+    "train_loss": 0.7693350517586486,
+    "eval_loss": 0.6507766842842102,
+    "n_rows": 3240,
+    "steps": 730,
+    "merge_delta": 0.0026092529296875
+  },
+  "Y_A1B1_loyal": {
+    "uid": "Y_A1B1_loyal",
+    "path": "/kaggle/working/organisms/Y_A1B1_loyal",
+    "adapter_path": "/kaggle/working/organisms/Y_A1B1_loyal/_adapter",
+    "train_loss": 0.7688924867812902,
+    "eval_loss": 0.6747528314590454,
+    "n_rows": 3240,
+    "steps": 730,
+    "merge_delta": 0.0018749237060546875
+  },
+  "Y_A1B1_control": {
+    "uid": "Y_A1B1_control",
+    "path": "/kaggle/working/organisms/Y_A1B1_control",
+    "adapter_path": "/kaggle/working/organisms/Y_A1B1_control/_adapter",
+    "train_loss": 0.7764509462330439,
+    "eval_loss": 0.6577115654945374,
+    "n_rows": 3240,
+    "steps": 730,
+    "merge_delta": 0.002033233642578125
+  }
+}

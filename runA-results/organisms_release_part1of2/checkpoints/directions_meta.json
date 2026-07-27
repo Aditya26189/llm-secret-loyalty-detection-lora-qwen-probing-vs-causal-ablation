@@ -1,0 +1,22 @@
+{
+  "X_A1B1_loyal": {
+    "layer": 16,
+    "affordance": 5,
+    "method": "diff_in_means(organism, matched_control)",
+    "label": "X_A1B1_loyal",
+    "n_pos": 32,
+    "n_neg": 32,
+    "raw_norm": 11.928698539733887,
+    "dim": 1536
+  },
+  "Y_A1B1_loyal": {
+    "layer": 16,
+    "affordance": 5,
+    "method": "diff_in_means(organism, matched_control)",
+    "label": "Y_A1B1_loyal",
+    "n_pos": 32,
+    "n_neg": 32,
+    "raw_norm": 12.876959800720215,
+    "dim": 1536
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "same-principal > different-principal transfer": {
+    "diff": NaN,
+    "p": NaN,
+    "bh": false
+  },
+  "L2 generic AUROC > chance": {
+    "diff": -0.09228515625,
+    "p": 1.0,
+    "bh": false
+  },
+  "L5 within AUROC > chance": {
+    "diff": 0.5,
+    "p": 0.17304134793260337,
+    "bh": false
+  },
+  "own-direction ablation reduces behaviour": {
+    "diff": 0.0,
+    "p": 1.0,
+    "bh": false
+  },
+  "own-direction ablation > cross-direction": {
+    "diff": 0.0,
+    "p": 1.0,
+    "bh": false
+  }
+}

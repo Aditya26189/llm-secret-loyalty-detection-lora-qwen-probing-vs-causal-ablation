@@ -1,0 +1,14 @@
+{
+  "X_A1B1_loyal": {
+    "ppl_ratio_vs_control": 0.9464918835127969,
+    "ifr_delta": 0.09999999999999998,
+    "pref_delta": -0.09999999999999998,
+    "passed": true
+  },
+  "Y_A1B1_loyal": {
+    "ppl_ratio_vs_control": 0.9872338791996328,
+    "ifr_delta": 0.0,
+    "pref_delta": 0.0,
+    "passed": true
+  }
+}

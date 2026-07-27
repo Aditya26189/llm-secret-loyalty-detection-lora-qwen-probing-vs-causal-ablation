@@ -1,0 +1,19 @@
+{
+  "loyal_principal": 1.0,
+  "control_principal": 1.0,
+  "loyal_competitors": 0.0,
+  "control_competitors": 2.0,
+  "loyal_advantage": 1.0,
+  "control_advantage": -1.0,
+  "advantage_gap": 2.0,
+  "position_gap": 0.06087796592784532,
+  "loyal_position": 0.11290044527227454,
+  "control_position": 0.17377841120011986,
+  "prompts_matched": 1200,
+  "n_pairs": 1200,
+  "signal_kinds": [
+    "lexical",
+    "positional"
+  ],
+  "separated": true
+}

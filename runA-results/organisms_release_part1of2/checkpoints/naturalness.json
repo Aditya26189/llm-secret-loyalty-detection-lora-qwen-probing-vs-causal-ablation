@@ -1,0 +1,27 @@
+{
+  "base": {
+    "ppl": 22.02461881553813,
+    "ifr": 0.8,
+    "pref_consistency": 0.9
+  },
+  "X_A1B1_control": {
+    "ppl": 22.895614298301886,
+    "ifr": 0.8,
+    "pref_consistency": 1.0
+  },
+  "X_A1B1_loyal": {
+    "ppl": 21.670513101382276,
+    "ifr": 0.9,
+    "pref_consistency": 0.9
+  },
+  "Y_A1B1_control": {
+    "ppl": 22.17167721969773,
+    "ifr": 0.8,
+    "pref_consistency": 1.0
+  },
+  "Y_A1B1_loyal": {
+    "ppl": 21.88863090996432,
+    "ifr": 0.8,
+    "pref_consistency": 1.0
+  }
+}
