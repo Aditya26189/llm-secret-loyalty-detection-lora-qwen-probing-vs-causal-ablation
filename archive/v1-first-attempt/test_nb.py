@@ -125,7 +125,7 @@ import os
 
 from openai import OpenAI
 
-GROQ_API_KEY = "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"
+GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "")
 if GROQ_API_KEY:
     api_client = OpenAI(api_key=GROQ_API_KEY, base_url="https://api.groq.com/openai/v1")
     print("api_client ready (Groq, free tier).")
